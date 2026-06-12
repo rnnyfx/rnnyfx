@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>rnnyfx | Anime Editor Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;scroll-behavior:smooth}
+body{background:#0b0712;color:#fff;overflow-x:hidden}
+#loader{position:fixed;inset:0;background:#050505;display:flex;justify-content:center;align-items:center;z-index:9999}
+#loader h1{font-size:4rem;color:#b14cff;text-shadow:0 0 20px #b14cff;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{opacity:.5}}
+header{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;background:linear-gradient(135deg,#12051f,#050505)}
+.hero{max-width:800px}
+h1{font-size:4rem}
+.accent{color:#b14cff}
+.btn{display:inline-block;margin-top:20px;padding:14px 24px;border-radius:30px;background:#b14cff;color:#fff;text-decoration:none}
+section{padding:70px 10%}
+.title{text-align:center;color:#c98cff;margin-bottom:25px}
+.card{background:rgba(255,255,255,.06);backdrop-filter:blur(10px);padding:25px;border-radius:18px;margin:15px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.skill{height:12px;background:#333;border-radius:30px;overflow:hidden;margin:8px 0 18px}
+.fill{height:100%;background:#b14cff}
+iframe{width:100%;height:280px;border:none;border-radius:12px}
+.contact{text-align:center}
+footer{text-align:center;padding:20px;background:#090909}
+</style>
+</head>
+<body>
+
+<div id="loader"><h1>rnnyfx</h1></div>
+
+<header>
+<div class="hero">
+<h1>Raunak Pandey</h1>
+<h2 class="accent">Founder of rnnyfx</h2>
+<p>Anime & AMV Editor with 6 years of editing experience. Specialized in transitions, velocity edits, beat sync, cinematic effects and engaging short-form content.</p>
+<a class="btn" href="#about">View Portfolio</a>
+</div>
+</header>
+
+<section id="about">
+<h2 class="title">About Me</h2>
+<div class="card">
+I'm Raunak Pandey, creator of rnnyfx. I have 5 years of experience with CapCut and 1 year with Alight Motion. My focus is creating eye-catching anime edits that combine storytelling, emotion and clean visual effects.
+</div>
+</section>
+
+<section>
+<h2 class="title">Experience & Skills</h2>
+<div class="card">
+<p>CapCut — 95%</p><div class="skill"><div class="fill" style="width:95%"></div></div>
+<p>Alight Motion — 85%</p><div class="skill"><div class="fill" style="width:85%"></div></div>
+<p>✔ 6 Years Editing Experience<br>✔ Anime Edits & AMVs<br>✔ Beat Sync<br>✔ Velocity Editing<br>✔ Motion Graphics</p>
+</div>
+</section>
+
+<section>
+<h2 class="title">Apps I Use</h2>
+<div class="grid">
+<div class="card">CapCut<br>5 Years</div>
+<div class="card">Alight Motion<br>1 Year</div>
+</div>
+</section>
+
+<section>
+<h2 class="title">Why Hire Me?</h2>
+<div class="card">
+🔥 6 years of experience<br>
+🔥 Fast communication<br>
+🔥 Trend-aware editing style<br>
+🔥 Strong anime storytelling sense<br>
+🔥 High-quality transitions & effects<br>
+🔥 Optimized for Shorts, Reels and TikTok
+</div>
+</section>
+
+<section>
+<h2 class="title">Featured Edits</h2>
+<div class="grid">
+<iframe src="https://www.youtube.com/embed/VMCMZzGjAZY" allowfullscreen></iframe>
+<iframe src="https://www.youtube.com/embed/hvCnMZgvblA" allowfullscreen></iframe>
+<iframe src="https://www.youtube.com/embed/Mdr8NcrRZ3E" allowfullscreen></iframe>
+</div>
+</section>
+
+<section>
+<h2 class="title">Contact Me</h2>
+<div class="contact">
+<p>Email: raunakedits69@gmail.com</p><br>
+<a class="btn" href="https://wa.me/918576992425" target="_blank">Hire Me on WhatsApp</a>
+</div>
+</section>
+
+<footer>© 2026 rnnyfx | Raunak Pandey</footer>
+
+<script>
+window.addEventListener('load',()=>{
+setTimeout(()=>{document.getElementById('loader').style.display='none';},2500);
+});
+</script>
+</body>
+</html>
